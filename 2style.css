@@ -1,0 +1,40 @@
+
+.product-section{
+    padding:60px 0;
+     background:rgb(255, 174, 0) ;
+}
+.product-text h2{
+    font-weight:bold;
+    margin-top: 5px;
+
+}
+
+.product-text p{
+    color:#777;
+}
+
+.btn-explore{
+    background:black;
+    color:rgb(236, 223, 223);
+    border-radius:25px;
+    padding:10px 25px;
+    
+}
+
+.product-card{
+    text-align:center;
+}
+
+.product-card img{
+    width:100%;
+    height:180px;
+    object-fit:contain;
+}
+
+.product-name{
+    font-weight:600;
+}
+
+.price{
+    color:#444
+}
